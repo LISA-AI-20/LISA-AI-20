@@ -83,8 +83,8 @@ A browser-based medicine information project with search, filters, sorting, and 
 ## Contact
 
 - GitHub: [@LISA-AI-20](https://github.com/LISA-AI-20)
-- Email: [Add your professional email address]
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: https://www.linkedin.com/in/akash-v-ab7025291
+- Email: akashpallikkunnam@gmail.com
 
 ---
 
